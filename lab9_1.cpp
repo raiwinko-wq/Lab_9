@@ -21,8 +21,8 @@ int main(){
 	{ 
 	cout << fixed << setprecision(2); 
 	
-	double prevBalance = initial; //เงินต้นเเต่ละปี
-	double interest = (rate / 100.0) * prevBalance;  //เงินดอกเพียวๆ
+	double prevBalance = initial;
+	double interest = (rate / 100.0) * prevBalance;  
 	double total = interest + prevBalance;
 	double actualPayment = (ppy > total) ? total : ppy; 
 	initial = total - actualPayment;
@@ -35,8 +35,5 @@ int main(){
 	cout << setw(13) << left << initial;
 	cout << "\n";
 	}
-	
-	
-
-	
+		
 }
